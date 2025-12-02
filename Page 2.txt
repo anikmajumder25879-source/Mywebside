@@ -1,0 +1,84 @@
+<Html>
+<Head>
+<Title>BLOCKY RULES AND SUPPORT</Title>
+</Head>
+<Body bgcolor="#BDEDFF">
+<font size="7"><B><P Align="Center">📜 Welcome to Our Minecraft Aternos Server!</P></B></font>
+
+
+
+<font size="5"><P Align="Center"><B>Before joining, please read and follow these rules carefully:<br></font>
+
+<font size="4">1️⃣<Br>
+ No Griefing or Stealing:<Br>
+Respect other players’ builds and items. Do not destroy or take anything that isn’t yours.<Br>
+
+2️⃣<Br>
+ No Hacking or Cheating:<Br>
+Fair play only! Mods or clients that give unfair advantages are strictly prohibited.<Br>
+
+3️⃣<Br>
+ Be Respectful:<Br>
+No harassment, hate speech, or toxic behavior. Treat everyone kindly.<Br>
+
+4️⃣<Br>
+ No Spamming or Advertising:<Br>
+Keep chat clean. Do not post irrelevant messages or promote other servers/products.<Br>
+
+5️⃣<Br>
+ Follow Staff Instructions:<Br>
+Listen to admins and moderators. They are here to keep the server fun and safe.<Br>
+
+6️⃣<Br>
+ No Bug Exploiting:<Br>
+Report glitches or bugs instead of abusing them.<Br>
+
+7️⃣<Br>
+ Keep Chat Family-Friendly:<Br>
+No NSFW or offensive content. Keep the environment friendly for all players.<Br>
+
+8️⃣<Br>
+ Have Fun and Play Fair!🎮<Br>
+Enjoy the server, cooperate with others, and help build a positive community.<Br></P></font>
+<H2><P Align="Center">🛡️ Consequences: Breaking rules may result in warnings, temporary bans, or permanent bans depending on severity.</P></H2><Br>
+<Br>
+<Br>
+<Br>
+<Br>
+<Br>
+<Br>
+<Br>
+<font size="5"><P Align="Center"><B>🛠️ Help & Support Rules<br></font></B>
+
+<font size="4">To keep this channel organized, please follow these rules:<Br>
+
+1️⃣<Br>
+ Only Support Messages<Br>
+Do not chat here. Use this channel only for server issues or help requests.<Br>
+
+2️⃣<Br>
+ No Spamming or Repeated Messages<Br>
+If staff didn’t respond yet, wait patiently.<Br>
+
+3️⃣<Br>
+ No Tagging Staff Without Reason<Br>
+Tag admins only if the issue is urgent.<Br>
+
+4️⃣<Br>
+ Give Clear Information<Br>
+Include your username + device + version when asking for help.<Br>
+
+5️⃣<Br>
+ No Asking for Ranks or OP<Br>
+This channel is not for permissions requests.<Br>
+
+6️⃣<Br>
+ Respect Everyone<Br>
+No rude or toxic behavior while asking for help</font></P><Br>
+<Br>
+<Br>
+<Br>
+<P Align="Center"><Img Src="C:\Users\jm\OneDrive\Pictures\Saved Pictures\Import\My folder\download (1).jpeg" height="300" width="500"><Br></P>
+<P Align="Center"><A href="MAIN PAGE.html">Back</A></P>
+</Body>
+</Html>
